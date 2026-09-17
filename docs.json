@@ -28,6 +28,7 @@
         "pages": [
           "introduction",
           "quickstart",
+          "workshop-quickstart",
           "requirements",
           "installation/ubuntu",
           "installation/osx"
@@ -589,6 +590,10 @@
     {
       "source": "/capabilities/memory/reference/intro",
       "destination": "/capabilities/memory/memory2-library"
+    },
+    {
+      "source": "/hackmit-quickstart",
+      "destination": "/workshop-quickstart"
     }
   ]
 }
