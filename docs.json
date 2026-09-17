@@ -10,10 +10,6 @@
   "appearance": {
     "default": "dark"
   },
-  "banner": {
-    "content": "\ud83d\ude80 dimTELE is live- drive your robot from anywhere over WebRTC. [Try Remote Teleop](/capabilities/teleoperation/hosted)",
-    "dismissible": true
-  },
   "favicon": "assets/favicon.png",
   "seo": {
     "metatags": {
@@ -203,7 +199,10 @@
   },
   "footer": {
     "socials": {
-      "github": "https://github.com/dimensionalOS/dimos"
+      "github": "https://github.com/dimensionalOS/dimos",
+      "x": "https://x.com/dimensionalos",
+      "discord": "https://discord.gg/dimos",
+      "website": "https://dimensional.org/prototype"
     }
   },
   "redirects": [
